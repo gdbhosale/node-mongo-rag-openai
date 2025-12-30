@@ -1,0 +1,29 @@
+{
+  "name": "node-mongo-rag-openai",
+  "version": "1.0.0",
+  "description": "Example eCommerce ChatBot in Node+Mongo with OpenAI RAG",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node seeder.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecommerce",
+    "node",
+    "mongodb",
+    "rag",
+    "ai",
+    "openai",
+    "chatbot"
+  ],
+  "author": "Ganesh Bhosale",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "dotenv": "^16.3.1",
+    "@faker-js/faker": "^8.3.1"
+  }
+}
